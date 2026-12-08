@@ -1,0 +1,192 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * MegaMart Design System
+ * Primary: Deep Teal (#0B4F4A)
+ * Accent: Lime (#9AE642) — used sparingly
+ * Surfaces: Warm Off-White (#F8F7F4) & Pure White (#FFFFFF)
+ */
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-muted: #f1efea;
+  --text: #14181a;
+  --text-muted: #64748b;
+  --border: #e6e4de;
+  --primary: #0b4f4a;
+  --primary-hover: #083d39;
+  --primary-foreground: #ffffff;
+  --accent: #9ae642;
+  --accent-hover: #86d42e;
+  --accent-foreground: #0b4f4a;
+  --danger: #dc2626;
+  --success: #15803d;
+
+  --shadow-card: 0 1px 3px rgba(11, 79, 74, 0.05), 0 1px 2px rgba(20, 24, 26, 0.04);
+  --shadow-card-hover: 0 12px 24px -8px rgba(11, 79, 74, 0.12), 0 4px 8px -4px rgba(20, 24, 26, 0.06);
+
+  /* Auth Modal Theme Tokens (Crextio-inspired warm yellow & cool grey-blue gradient) */
+  --auth-font: 'Outfit', var(--font-sans);
+  --auth-backdrop: rgba(132, 144, 160, 0.48);
+  --auth-grad-tl: #e7ebee;
+  --auth-grad-mid: #f3efe2;
+  --auth-grad-br: #fbf0c2;
+  --auth-input-bg: rgba(255, 255, 255, 0.72);
+  --auth-yellow: #f8d96b;
+  --auth-yellow-hover: #f2cf52;
+  --auth-ink: #1f2328;
+  --auth-muted: #6b7280;
+  --auth-border: rgba(31, 35, 40, 0.24);
+  --auth-glass: rgba(255, 255, 255, 0.78);
+  --auth-dark-card: rgba(24, 27, 32, 0.76);
+}
+
+.dark {
+  --bg: #0f1413;
+  --surface: #161d1c;
+  --surface-muted: #1f2927;
+  --text: #f3f4f6;
+  --text-muted: #9ca3af;
+  --border: #273432;
+  --primary: #14746d;
+  --primary-hover: #198c83;
+  --primary-foreground: #ffffff;
+  --accent: #9ae642;
+  --accent-hover: #86d42e;
+  --accent-foreground: #0b4f4a;
+  --danger: #ef4444;
+  --success: #22c55e;
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-card-hover: 0 12px 24px -8px rgba(0, 0, 0, 0.4);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-text: var(--text);
+  --color-foreground: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-muted-foreground: var(--text-muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-card: var(--shadow-card);
+  --shadow-card-hover: var(--shadow-card-hover);
+
+  --spacing-container: 85rem;
+
+  --breakpoint-sm: 30rem;  /* 480px */
+  --breakpoint-md: 48rem;  /* 768px */
+  --breakpoint-lg: 64rem;  /* 1024px */
+  --breakpoint-xl: 80rem;  /* 1280px */
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+
+  img,
+  svg,
+  video,
+  canvas {
+    max-width: 100%;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form inputs */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.wrap-anywhere {
+  overflow-wrap: anywhere;
+}
+
+.container-app {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 768px) {
+  .container-app {
+    padding-inline: 1.5rem;
+  }
+}
+
+.safe-pb {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.safe-pt {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (hover: hover) {
+  .hover-lift {
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+  }
+}

@@ -1,0 +1,290 @@
+import type {
+  CategoryItem,
+  DealOfTheDayItem,
+  HeroCarouselSlide,
+  ShowcaseSlide,
+} from '../types/home.types'
+
+export const HERO_TOP_PROMO_SLIDES: HeroCarouselSlide[] = [
+  {
+    id: 'top-promo-1',
+    badge: 'Audio Deal',
+    title: 'Wireless ANC Headphones',
+    subtitle: 'Studio-grade sound & 40h battery',
+    ctaLabel: 'Shop Audio',
+    ctaTo: '/shop?category=electronics',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80',
+    bgClass: 'bg-[#E5EFED] text-gray-900',
+  },
+  {
+    id: 'top-promo-2',
+    badge: '20% Off',
+    title: 'Fresh Citrus Harvest',
+    subtitle: 'Sun-ripened oranges & Meyer lemons',
+    ctaLabel: 'Shop Produce',
+    ctaTo: '/shop?category=produce',
+    image: 'https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=500&q=80',
+    bgClass: 'bg-[#F3F2EC] text-gray-900',
+  },
+  {
+    id: 'top-promo-3',
+    badge: 'New Drop',
+    title: 'Smart Home Speakers',
+    subtitle: 'Room-filling acoustic precision',
+    ctaLabel: 'Explore Tech',
+    ctaTo: '/shop?category=electronics',
+    image: 'https://images.unsplash.com/photo-1545454675-3531b543be5d?w=500&q=80',
+    bgClass: 'bg-[#EAEEF0] text-gray-900',
+  },
+]
+
+export const HERO_BOTTOM_PROMO_SLIDES: HeroCarouselSlide[] = [
+  {
+    id: 'bottom-promo-1',
+    title: 'Organic Farm Vegetables',
+    subtitle: 'Picked crisp every morning',
+    ctaLabel: 'Shop Now',
+    ctaTo: '/shop?category=produce',
+    image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80',
+    bgClass: 'bg-surface text-text',
+  },
+  {
+    id: 'bottom-promo-2',
+    badge: 'Pro Setup',
+    title: '4K Monitors & Keyboards',
+    subtitle: 'Upgrade your desk workspace',
+    ctaLabel: 'Shop Tech',
+    ctaTo: '/shop?category=electronics',
+    image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500&q=80',
+    bgClass: 'bg-[#EAEFEA] text-gray-900',
+  },
+  {
+    id: 'bottom-promo-3',
+    title: 'Warm Artisan Bakery',
+    subtitle: 'Slow-fermented sourdough daily',
+    ctaLabel: 'Shop Bakery',
+    ctaTo: '/shop?category=dairy',
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80',
+    bgClass: 'bg-[#F3EFEA] text-gray-900',
+  },
+]
+
+export const HERO_MAIN_SLIDES: HeroCarouselSlide[] = [
+  {
+    id: 'main-slide-1',
+    badge: 'Mega Mart',
+    title: 'Everything You Need, One Trusted Mart',
+    subtitle:
+      'From flagship laptops and wireless audio to farm-fresh vegetables and pantry staples — all delivered same day.',
+    ctaLabel: 'Shop All',
+    ctaTo: '/shop',
+    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80',
+    bgClass: 'bg-primary text-primary-foreground',
+  },
+  {
+    id: 'main-slide-2',
+    badge: 'Tech & Electronics',
+    title: 'Next-Gen Laptops & Smart Living',
+    subtitle:
+      'Save up to 25% on ultrabooks, 4K creator monitors, and noise-cancelling headphones with 1-year warranty.',
+    ctaLabel: 'Shop Electronics',
+    ctaTo: '/shop?category=electronics',
+    image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80',
+    bgClass: 'bg-[#083D39] text-white',
+  },
+  {
+    id: 'main-slide-3',
+    badge: 'Fresh Harvest',
+    title: 'Farm-Fresh Produce in Under 2 Hours',
+    subtitle:
+      'Crisp organic vegetables, seasonal fruits, and artisan bakery goods delivered straight to your kitchen.',
+    ctaLabel: 'Shop Groceries',
+    ctaTo: '/shop?category=produce',
+    image: 'https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&q=80',
+    bgClass: 'bg-[#0D5C55] text-white',
+  },
+]
+
+export const TOP_SHOWCASE_SLIDES: ShowcaseSlide[] = [
+  {
+    id: 'showcase-1',
+    badge: 'Tech Week',
+    titleLine1: 'Upgrade Gear.',
+    titleLine2: 'Save Bigger.',
+    subtitle: 'Laptops, 4K monitors & smart accessories in stock.',
+    ctaLabel: 'Explore Tech',
+    ctaTo: '/shop?category=electronics',
+    discountLabel: 'UP TO 50% OFF',
+    image: '/images/hero-tech-banner.jpg',
+  },
+  {
+    id: 'showcase-2',
+    badge: 'Big Savings Event',
+    titleLine1: 'Shop Smart.',
+    titleLine2: 'Live Better.',
+    subtitle: 'Premium Quality. Unbeatable Prices.',
+    ctaLabel: 'Shop Now',
+    ctaTo: '/shop',
+    discountLabel: 'UP TO 70% OFF',
+    image: '/images/hero-showcase-1.jpg',
+  },
+  {
+    id: 'showcase-3',
+    badge: 'Fresh Market',
+    titleLine1: 'Farm Fresh.',
+    titleLine2: 'Delivered Fast.',
+    subtitle: 'Crisp organic vegetables & daily pantry essentials.',
+    ctaLabel: 'Shop Groceries',
+    ctaTo: '/shop?category=produce',
+    discountLabel: 'UP TO 40% OFF',
+    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80',
+  },
+]
+
+export const QUICK_CATEGORIES: CategoryItem[] = [
+  {
+    id: 'qc-1',
+    name: 'Mobiles',
+    slug: 'mobiles',
+    count: 24,
+    image: '/images/categories/mobiles.jpg',
+  },
+  {
+    id: 'qc-2',
+    name: 'Laptops',
+    slug: 'laptops',
+    count: 18,
+    image: '/images/categories/laptops.jpg',
+  },
+  {
+    id: 'qc-3',
+    name: 'Electronics',
+    slug: 'electronics',
+    count: 42,
+    image: '/images/categories/electronics.jpg',
+  },
+  {
+    id: 'qc-4',
+    name: 'Fashion',
+    slug: 'fashion',
+    count: 55,
+    image: '/images/categories/fashion.jpg',
+  },
+  {
+    id: 'qc-5',
+    name: 'Home & Living',
+    slug: 'home',
+    count: 31,
+    image: '/images/categories/home-living.jpg',
+  },
+  {
+    id: 'qc-6',
+    name: 'Beauty',
+    slug: 'beauty',
+    count: 27,
+    image: '/images/categories/beauty.jpg',
+  },
+  {
+    id: 'qc-7',
+    name: 'Sports',
+    slug: 'sports',
+    count: 19,
+    image: '/images/categories/sports.jpg',
+  },
+  {
+    id: 'qc-8',
+    name: 'Groceries',
+    slug: 'produce',
+    count: 68,
+    image: '/images/categories/groceries.jpg',
+  },
+  {
+    id: 'qc-9',
+    name: 'Toys',
+    slug: 'toys',
+    count: 16,
+    image: '/images/categories/toys.jpg',
+  },
+  {
+    id: 'qc-10',
+    name: 'More',
+    slug: '',
+    count: 100,
+    image: '',
+  },
+]
+
+export const DEAL_OF_THE_DAY_ITEMS: DealOfTheDayItem[] = [
+  {
+    id: 'dotd-1',
+    slug: 'iphone-17-pro-max-512gb',
+    name: 'iPhone 17 Pro Max',
+    description:
+      'Aerospace-grade titanium frame, 48MP Pro camera system, and all-day battery life with USB-C fast charging.',
+    price: 134900,
+    originalPrice: 154900,
+    badge: 'SALE',
+    initialSeconds: 18 * 86400 + 6 * 3600 + 1 * 60 + 27,
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80',
+  },
+  {
+    id: 'dotd-2',
+    slug: 'samsung-galaxy-s25-ultra-512gb',
+    name: 'Samsung Galaxy S25 Ultra 5G 512GB',
+    description:
+      'Built-in S Pen, 200MP ultra-wide camera array, and anti-reflective QHD+ AMOLED 120Hz display.',
+    price: 114999,
+    originalPrice: 134999,
+    badge: 'SALE',
+    initialSeconds: 60 * 86400 + 6 * 3600 + 1 * 60 + 27,
+    image: 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&q=80',
+  },
+  {
+    id: 'dotd-3',
+    slug: 'macbook-pro-14-m4',
+    name: 'UltraBook Pro 14" M-Series 512GB',
+    description:
+      '16GB unified memory, Liquid Retina XDR display, and up to 18 hours of wireless productivity.',
+    price: 149900,
+    originalPrice: 179900,
+    badge: 'SALE',
+    initialSeconds: 12 * 86400 + 11 * 3600 + 42 * 60 + 15,
+    image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80',
+  },
+  {
+    id: 'dotd-4',
+    slug: 'studio-anc-headphones',
+    name: 'Studio Wireless ANC Headphones',
+    description:
+      'Adaptive noise cancellation, lossless USB-C audio, and memory-foam ear cushions for all-day comfort.',
+    price: 14999,
+    originalPrice: 19999,
+    badge: 'SALE',
+    initialSeconds: 9 * 86400 + 4 * 3600 + 19 * 60 + 50,
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80',
+  },
+  {
+    id: 'dotd-5',
+    slug: 'creator-4k-oled-monitor',
+    name: '27" 4K UHD IPS Creator Monitor',
+    description:
+      'Factory-calibrated 99% DCI-P3 color gamut with single-cable 90W USB-C power delivery.',
+    price: 28999,
+    originalPrice: 36999,
+    badge: 'SALE',
+    initialSeconds: 5 * 86400 + 8 * 3600 + 33 * 60 + 10,
+    image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&q=80',
+  },
+  {
+    id: 'dotd-6',
+    slug: 'aeroflex-running-shoes',
+    name: 'AeroFlex Pro Running Sneakers',
+    description:
+      'Lightweight engineered mesh upper with dual-density responsive midsole for road and track.',
+    price: 4999,
+    originalPrice: 6999,
+    badge: 'SALE',
+    initialSeconds: 3 * 86400 + 15 * 3600 + 5 * 60 + 44,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80',
+  },
+]
